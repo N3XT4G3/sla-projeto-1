@@ -1,0 +1,27 @@
+#COMEÇO 23h17
+
+import random
+
+nome = input("Seu nome?" )
+idade = int(input("qual a sua idade? "))
+vip = input("voce possui o vip? s/n: ")
+
+chave_de_acesso_vip = random.randint(1000, 9999)
+
+print(f"(DEBUG) senha gerada: {chave_de_acesso_vip}")
+
+if vip =="s":
+    chave = int(input("Digite a sua chave de acesso: "))
+    if chave == chave_de_acesso_vip:
+        print(f"{nome}, senha correta ✅ ")
+        print(f"ACESSO LIBERADO 🔓 ")
+    else:
+        print("Senha Incorreta X ")
+        print("ACESSO NEGADO ")
+else:
+    print(f"{nome}, você não acaba de ter o  acesso bloqueado XD ")
+
+
+
+#JA TEM UM TEMPO QUE EU TO QUEBRANDO CABEÇA AQUI E NEM SEI MEXER NO GIT HUB MOTIVAÇAO, NE?
+
