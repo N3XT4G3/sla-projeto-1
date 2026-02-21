@@ -1,0 +1,18 @@
+###DESAFIO_1###
+#print( "Olá estou aprendendo Python !" )
+
+###DESAFIO_2###
+#nome = input( "Qual o seu nome?" )
+#idade = input( "Qual a sua idade?" )
+#
+#print( f"Olá {nome}, {idade} anos, prazer me chamo Py" )
+
+###DESAFIO_3###
+#nu1 = int(input( f"Escolha um número: "))
+#nu2 = int(input( f"Escolha outro número: "))
+#resultado_positivo = nu1 + nu2 
+#resultado_negativo = nu1 - nu2 
+
+#print(f" {resultado_positivo} ")
+
+#print(f" {resultado_negativo} ")
